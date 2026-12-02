@@ -22,3 +22,40 @@ html[lang="zh-CN"] .intro-text { line-height: 2; }
 
 .experience .org-logo { width: 5.25rem; height: 2rem; object-fit: contain; }
 @media (max-width: 600px) { .experience .org-logo { width: 3.75rem; height: 1.75rem; } }
+
+/* Keep the profile compact and reserve the majority of the page for reading. */
+.main-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(28px, 4vw, 64px);
+  max-width: 1440px;
+  box-sizing: border-box;
+  margin: 60px auto 0;
+  padding: 36px clamp(24px, 3vw, 48px);
+  width: 100%;
+}
+.left-hero {
+  position: sticky;
+  top: 88px;
+  left: auto;
+  transform: none;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  align-self: start;
+  text-align: center;
+}
+.right-content { min-width: 0; width: 100%; margin: 0; padding: 0; }
+.content-shell { margin: 0; }
+.left-hero .profile-pic { width: 200px; margin: 0 auto 20px; }
+.left-hero .meta-linkitem { width: 100%; box-sizing: border-box; }
+.left-hero .meta-link { width: 100%; }
+@media (max-width: 900px) {
+  .main-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 24px; }
+  .left-hero { position: static; max-width: 400px; margin: 0 auto; }
+  .left-hero .profile-pic { width: 180px; }
+}
+@media (max-width: 480px) {
+  .main-layout { padding: 24px 16px; }
+}
