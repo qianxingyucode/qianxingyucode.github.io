@@ -2,6 +2,17 @@
 <html lang="%SITE_LANGUAGE%">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      // Preserve old language links while keeping one crawlable URL per language.
+      const params = new URLSearchParams(location.search);
+      const lang = params.get('lang');
+      if (lang === 'zh' || lang === 'en' || location.pathname === '/en.html') {
+        const path = lang === 'zh' ? '/zh.html' : '/';
+        params.delete('lang');
+        const query = params.toString();
+        location.replace(path + (query ? '?' + query : '') + location.hash);
+      }
+    </script>
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-xq.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon-xq.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />

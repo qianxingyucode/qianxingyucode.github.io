@@ -1,6 +1,8 @@
 import chinese from '../config/content-zh.json';
 import english from '../config/content-en.json';
-export const language = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('lang') === 'zh' ? 'zh' : 'en';
+export const language = import.meta.env.SSR
+  ? (process.env.PRERENDER_LANGUAGE === 'zh' ? 'zh' : 'en')
+  : (window.location.pathname === '/zh.html' ? 'zh' : 'en');
 const content = language === 'en' ? english : chinese;
 const {site: siteData, hero: heroData, about: aboutData, news: newsItems, publications: publicationItems, experience: experienceItems, education: educationData, awards: awardsData, projects: projectItems} = content;
 export const t = (en, zh) => language === 'en' ? en : zh;
@@ -73,6 +75,8 @@ export const projects = projectItems.map((project) => ({
   image: resolveAsset(project.image),
   video: resolveAsset(project.video),
 }));
+
+export const themeStyles = Object.entries(theme).filter(([, value]) => value).map(([name, value]) => `${name}:${value}`).join(";");
 
 export function applyTheme() {
   Object.entries(theme).forEach(([name, value]) => {
