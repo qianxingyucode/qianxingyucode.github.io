@@ -38,6 +38,7 @@ ${['/', '/zh.html'].map(url => `  <url><loc>${origin}${url}</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="${origin}/zh.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="${origin}/" />
   </url>`).join('\n')}
+  <url><loc>${origin}/blog/why-self-improving-agents-get-worse/</loc></url>
 </urlset>\n`);
 
 await import('./verify-prerender.js');

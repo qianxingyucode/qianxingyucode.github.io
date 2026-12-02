@@ -121,6 +121,23 @@
   },
   "news": [
     {
+      "date": "2026.12",
+      "segments": [
+        {
+          "text": "New interactive research essay: "
+        },
+        {
+          "text": "Why Self-Improving Agents Get Worse",
+          "strong": true,
+          "kind": "paper",
+          "href": "/blog/why-self-improving-agents-get-worse/"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
       "date": "2026",
       "segments": [
         {

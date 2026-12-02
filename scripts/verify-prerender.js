@@ -27,6 +27,9 @@ for (const [file, language, name, url] of [
 assert.equal(fs.readFileSync('dist/en.html', 'utf8'), fs.readFileSync('dist/index.html', 'utf8'));
 assert.ok(fs.readFileSync('dist/robots.txt', 'utf8').includes(`Sitemap: ${origin}/sitemap.xml`));
 const sitemap = fs.readFileSync('dist/sitemap.xml', 'utf8');
-assert.equal((sitemap.match(/<loc>/g) || []).length, 2);
+assert.equal((sitemap.match(/<loc>/g) || []).length, 3);
 for (const url of ['/', '/zh.html']) assert.ok(sitemap.includes(`<loc>${origin}${url}</loc>`));
 console.log('Compatibility page, robots.txt, and canonical sitemap verified');
+
+assert.ok(sitemap.includes('<loc>'+origin+'/blog/why-self-improving-agents-get-worse/</loc>'));
+assert.ok(fs.existsSync('dist/blog/why-self-improving-agents-get-worse/index.html'));
