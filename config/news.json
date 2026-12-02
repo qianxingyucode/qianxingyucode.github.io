@@ -3,7 +3,7 @@
     "date": "2026.12",
     "segments": [
       {
-        "text": "New interactive research essay: "
+        "text": "New blog: "
       },
       {
         "text": "Why Self-Improving Agents Get Worse",
@@ -12,7 +12,7 @@
         "href": "/blog/why-self-improving-agents-get-worse/"
       },
       {
-        "text": "."
+        "text": " — how evaluation noise derails agent self-improvement."
       }
     ]
   },

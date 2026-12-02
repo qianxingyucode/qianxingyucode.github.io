@@ -1,0 +1,5 @@
+.blog-entry { margin: 0 0 1.5rem; padding: 20px 22px; border: 1px solid #e5e9e8; border-radius: 12px; background: #fdfefd; }
+.blog-entry time { color: #5c756d; font-size: .8rem; font-variant-numeric: tabular-nums; }
+.blog-entry h3 { margin: 8px 0; font-size: 1.08rem; line-height: 1.5; }
+.blog-entry h3 a { color: #28594b; text-underline-offset: 4px; }
+.blog-entry p { margin: 0; color: #555f5b; font-size: .9rem; line-height: 1.8; }

@@ -124,7 +124,7 @@
       "date": "2026.12",
       "segments": [
         {
-          "text": "交互式研究博客已上线："
+          "text": "新博客："
         },
         {
           "text": "Why Self-Improving Agents Get Worse",
@@ -133,7 +133,7 @@
           "href": "/blog/why-self-improving-agents-get-worse/"
         },
         {
-          "text": "（为什么自我改进的智能体反而退步）。"
+          "text": "，探讨评估噪声如何让智能体的自我改进适得其反。"
         }
       ]
     },

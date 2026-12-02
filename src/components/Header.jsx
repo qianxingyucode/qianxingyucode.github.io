@@ -15,6 +15,7 @@ function DailyPaperIcon(props) {
 const NAV = [
   { id: "about", label: "About", icon: UserRound },
   { id: "news", label: "News", icon: Newspaper },
+  { id: "blog", label: "Blog", icon: BookOpen },
   { id: "publications", label: "Publications", icon: BookOpen },
   { id: "experience", label: "Experience", icon: BriefcaseBusiness },
   ...(isSectionVisible(education) ? [{ id: "education", label: "Education", icon: GraduationCap }] : []),
@@ -45,7 +46,7 @@ export default function Header() {
       <button className={`hamburger ${menuOpen ? "open" : ""}`} onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen}><span className="bar bar1" /><span className="bar bar2" /><span className="bar bar3" /></button>
       <nav className={`header-nav ${menuOpen ? "show" : ""}`}>{NAV.map((item) => {
         const Icon = item.icon;
-        return <button key={item.id} className="nav-item" onClick={() => handleClick(item.id)}><span className="nav-item-content"><Icon aria-hidden="true" />{t(item.label, ({About:"简介",News:"动态",Publications:"论文",Experience:"经历",Education:"教育",Awards:"奖项",Projects:"项目"})[item.label])}</span></button>;
+        return <button key={item.id} className="nav-item" onClick={() => handleClick(item.id)}><span className="nav-item-content"><Icon aria-hidden="true" />{t(item.label, ({About:"简介",News:"动态",Blog:"博客",Publications:"论文",Experience:"经历",Education:"教育",Awards:"奖项",Projects:"项目"})[item.label])}</span></button>;
       })}<a className="nav-item language-link" href={language === "zh" ? "/" : "/zh.html"} lang={language === "zh" ? "en" : "zh"}>{language === "zh" ? "EN" : "中文"}</a></nav>
     </div></header>
   );

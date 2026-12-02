@@ -7,6 +7,7 @@ import Experience from './components/Experience';
 import Footer from './components/Footer';
 import './App.css';
 import "./css/Typography.css";
+import Blog from "./components/Blog.jsx";
 import News from "./components/News.jsx";
 import Projects from "./components/Projects.jsx";
 import AcademicBackground from "./components/AcademicBackground.jsx";
@@ -25,6 +26,7 @@ function App() {
                     <div className="content-shell">
                         <About />
                         <News />
+                        <Blog />
                         <Publications />
                         <Experience />
                         <AcademicBackground />
